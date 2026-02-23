@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/I5xWQSSIp60?si=jynTfclmklF77xI0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+
+    <br><br>
+    <table class="tabela">
+        <tr><th>Horário dos Shows</th></tr>
+        <tr>
+            <td>Show 1</td>
+            <td>20:00 - 21:00</td>
+        </tr>
+        <tr>
+            <td>Show 2</td>
+            <td>21:00 - 22:00</td>
+        </tr>
+        <tr>
+            <td>Show 3</td>
+            <td>22:00 - 23:00</td>
+        </tr>
+    </table>
+    <br><br>
+    <h1>Formulário de Inscrição</h1>
+
+    <!-- action="/cadastro" method="post"  -->
+    <form id="formCadastro" class="form">
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" placeholder="Insira seu nome" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="Insira seu email" required>
+        <br><br>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" name="telefone" id="telefone" placeholder="Insira seu telefone" required>
+        <br><br>
+
+        <section class="escolha">
+            <label for="escolha">Escolha uma opção:</label>
+            <input type="radio" name="escolha" id="escolha1" value="opcao1" required>
+            <label for="escolha1">Pista</label>
+            <input type="radio" name="escolha" id="escolha2" value="opcao2" required>
+            <label for="escolha2">VIP</label>
+            <input type="radio" name="escolha" id="escolha3" value="opcao3" required>
+            <label for="escolha3">Camarote</label>
+        </section>
+        <br><br>
+
+        <input type="checkbox" name="atualizacoes" id="atualizacoes">
+        <label for="atualizacoes">Receber atualizações por e-mail</label>
+        <br><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

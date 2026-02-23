@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+iframe{
+    display: block;
+    margin: 0 auto;
+}
+
+.tabela{
+    margin: 0 auto;
+}
+
