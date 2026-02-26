@@ -1,4 +1,26 @@
+body{
+    background-color: wheat;
+}
+
 h1{
+    text-align: center;
+}
+
+.info{
+    display: grid;
+}
+
+.tabela{
+    margin: 0 auto;
+}
+
+img{
+    margin: auto;
+    width: 70%;
+}
+
+
+p{
     text-align: center;
 }
 
@@ -8,12 +30,12 @@ h1{
     align-items: center;
 }
 
-iframe{
-    display: block;
-    margin: 0 auto;
+input{
+    border-radius: 5px;
 }
 
-.tabela{
-    margin: 0 auto;
-}
+button{
+    border: 2px solid brown;
+    border-radius: 5px;
 
+}
